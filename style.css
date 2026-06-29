@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+     background-image: url('moey\ cat.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100%;
+
+}
+.expense{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+       text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-balance{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.income{
+
+      display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 40px;
+    padding: 0px 490px;
+
+}
+.incom{
+    background-color: greenyellow;
+    padding: 20px 20px;
+        box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+
+    border: 4px solid darkgreen;
+    border-radius: 30%;
+}
+.exo{
+     background-color: pink;
+    padding: 20px 20px;
+    box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+    border: 4px solid palevioletred;
+    border-radius: 30%;
+}
+.icons{
+           font-size: 20px;
+
+    height: 200px;
+ display: flex;
+ flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.des{
+    padding: 27px;
+    width: 300px;
+    height: 25px;
+}
+.amt{
+    padding: 27px;
+    width: 300px;
+    height: 25px;
+}
+.op{
+     padding: 9px;
+    width: 300px;
+    height: 55px;
+    
+}
+.btn1{
+    padding: 12px;
+    background-color: lightblue;
+    border-radius: 20%;
+        box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+
+    width: 300px;
+}
+
+.history{
+      display: flex;
+      flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.food{
+    width: 300px;
+    height: 30px;
+    background-color: lightcyan;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    border: 3px solid cyan;
+        box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+
+    border-radius: 20%
+}
+.outings{
+width: 300px;
+    height: 30px;
+    background-color: lightgreen;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    border: 3px solid green;
+        box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+
+    border-radius: 20%
+}
+.clothes{
+width: 300px;
+    height: 30px;
+    background-color: lightgoldenrodyellow;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    border: 3px solid goldenrod;
+        box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+
+    border-radius: 20%
+}
+.entertainment{
+width: 300px;
+    height: 65px;
+        box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+
+    background-color: lightpink;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    border: 3px solid rgb(225, 43, 73);
+    border-radius: 20%
+}
+
+.btn{
+    padding: 9px 8px;
+    background-color: red;
+    border: none;
+    color: white;
+    border-radius: 20%;
+    
+}
